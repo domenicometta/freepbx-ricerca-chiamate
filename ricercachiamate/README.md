@@ -1,5 +1,5 @@
-# Ricerca chiamate
+# Call Search for FreePBX
 
-Modulo FreePBX in italiano per cercare nello storico e ascoltare le registrazioni. La documentazione completa, le istruzioni di compilazione e i test sono distribuiti con il repository sorgente.
+An Italian-language FreePBX module for call history, call routing, and recording playback. Installation instructions, build scripts, and tests are included in the source repository.
 
-In FreePBX apri **Report → Ricerca chiamate**. È richiesto l'accesso amministrativo alle sezioni **Ricerca chiamate** e **CDR Reports**. FFmpeg con `libmp3lame` è facoltativo e abilita il download MP3.
+In FreePBX, open **Reports → Ricerca chiamate**. The page requires administrative access to both **Ricerca chiamate** and **CDR Reports**. FFmpeg with `libmp3lame` is optional and enables MP3 downloads.

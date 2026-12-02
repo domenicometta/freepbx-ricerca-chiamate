@@ -1,34 +1,34 @@
-# Ricerca chiamate per FreePBX
+# Call Search for FreePBX
 
-Modulo in italiano per trovare le chiamate per numero, vedere come sono state instradate e riascoltare l'audio. Nel menu FreePBX compare sotto **Report → Ricerca chiamate**.
+Search call detail records (CDRs), follow call routing, and play recordings from **Reports → Ricerca chiamate**. The module interface is in Italian.
 
-## Funzioni
+![Illustrative preview of the Italian call search interface with fictional call data](docs/images/call-search-preview.png)
 
-- Ricerca per data, numero in entrambe le direzioni, mittente, destinazione, direzione, esito e disponibilità dell'audio.
-- Riconoscimento dei prefissi italiani `+39` e `0039` e delle varianti nazionali. Il filtro del numero è a corrispondenza esatta dopo normalizzazione.
-- Una scheda per chiamata correlata, con il dettaglio dei singoli rami. Gli eventi CEL mostrano, quando presenti, ingressi in conversazione, chiusure, trasferimenti e altri passaggi.
-- Esportazione di tutti i risultati filtrati in CSV e vista di stampa A4 con salvataggio PDF dal browser.
-- Ascolto nel browser per WAV compatibili, MP3 e Ogg, download in formato originale e conversione facoltativa in MP3.
-- Lettura dello storico FreePBX e degli audio esistenti, con accesso riservato ai profili autorizzati.
+## Features
 
-## Compatibilità
+- Search by date, phone number, caller, destination, direction, outcome, and recording availability. The general number field searches both sides of the call and recognizes Italian country-code variants.
+- See one result per correlated call, with the outcome in its own column. Expand the routing details to see individual call legs and, where available, Asterisk CEL events.
+- Play browser-compatible recordings, download the original file, or download an MP3 when conversion is available.
+- Export the filtered results as CSV or save an A4 print view as PDF from the browser.
+- Use the existing FreePBX records and recordings through authenticated, read-only access.
 
-| Piattaforma | Stato |
+## Compatibility
+
+| Platform | Status |
 |---|---|
-| FreePBX 16.0.50, PHP 7.4, MariaDB e Asterisk | Pacchetto installato su una VM di produzione. Verifiche tecniche eseguite su CDR, CEL, audio, conversione e permessi. |
-| FreePBX 17, PHP 8.x | Pacchetto con metadati dedicati. Da collaudare su una VM FreePBX 17 prima dell'uso in produzione. |
-| Incredible PBX basato su FreePBX 16 o 17 | Compatibilità attesa con PHP supportato, Gestore moduli e schema CDR di FreePBX. Da verificare per ogni distribuzione. |
+| FreePBX 16.0.50 with PHP 7.4 and MariaDB | Installed and tested with CDRs, CEL, recording playback and downloads, MP3 conversion, exports, and access checks. |
+| FreePBX 17 with PHP 8.x | A dedicated package is available. Test on a FreePBX 17 instance before production use. |
+| Incredible PBX based on FreePBX 16 or 17 | Compatibility depends on the distribution's module manager, PHP version, CDR schema, and recording layout. |
 
-Il modulo usa PHP 7.4 o superiore, il modulo CDR di FreePBX e un database MySQL o MariaDB con schema FreePBX. Per i dettagli del percorso serve anche il registro CEL. L'opzione MP3 richiede FFmpeg con `libmp3lame` e GNU `timeout`.
+## Documentation
 
-## Documentazione
+- [Installation and upgrades](docs/INSTALLAZIONE.md)
+- [User guide](docs/USO.md)
+- [Architecture and testing](docs/TECNICA.md)
+- [GitHub publishing guide](docs/GITHUB.md)
+- [Changelog](CHANGELOG.md)
 
-- [Installazione, aggiornamento e disinstallazione](docs/INSTALLAZIONE.md)
-- [Guida per chi usa il modulo](docs/USO.md)
-- [Architettura, compatibilità e collaudo](docs/TECNICA.md)
-- [Creazione del repository e della prima release su GitHub](docs/GITHUB.md)
-
-## Compilazione
+## Build
 
 ```bash
 ./build.sh 16
@@ -36,4 +36,4 @@ Il modulo usa PHP 7.4 o superiore, il modulo CDR di FreePBX e un database MySQL 
 php tests/offline.php
 ```
 
-I pacchetti vengono salvati in `dist/`. Licenza [GPL-3.0-o-successiva](LICENSE).
+Packages are written to `dist/`. The project is licensed under [GPL-3.0-or-later](LICENSE).
