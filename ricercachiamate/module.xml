@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module>
+  <rawname>ricercachiamate</rawname>
+  <name>Ricerca chiamate</name>
+  <version>16.0.3</version>
+  <publisher>Ricerca chiamate</publisher>
+  <license>GPLv3+</license>
+  <licenselink>https://www.gnu.org/licenses/gpl-3.0.html</licenselink>
+  <description>Ricerca dello storico, percorso chiamate e ascolto delle registrazioni.</description>
+  <category>Reports</category>
+  <menuitems><ricercachiamate>Ricerca chiamate</ricercachiamate></menuitems>
+  <depends><module>framework ge 16.0</module><module>cdr ge 16.0</module></depends>
+  <supported><version>16.0</version></supported>
+</module>

@@ -1,0 +1,12 @@
+/dist/
+*.wav
+*.WAV
+*.mp3
+*.ogg
+*.gsm
+*.sql
+*.sql.gz
+*.log
+.env
+.env.*
+freepbx-ricerca-chiamate.php
